@@ -1,0 +1,9 @@
+{
+  "fiscal_year": 2026,
+  "ltv_horizon_months": 36,
+  "min_gross_margin_pct": 65.0,
+  "min_nrr_pct": 90.0,
+  "min_ltv_cac_ratio": 3.0,
+  "max_payback_months": 14.0,
+  "sql_tolerance_usd": 0.01
+}

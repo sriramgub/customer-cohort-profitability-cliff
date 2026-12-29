@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "customer-cohort-profitability-cliff"
+version = "1.0.0"
+description = "Deterministic cohort unit economics, CAC payback, NRR cliff, LTV:CAC hurdle, and SQLite contribution margin parity auditor."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Sriram Gubbala", email = "sriramgubbala@mycvcareer.com"}]
+
+[project.scripts]
+cohort-cliff = "cohort_cliff.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

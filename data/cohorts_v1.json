@@ -1,0 +1,437 @@
+{
+  "cohort_set": "FY2025-26 Customer Cohorts (Baseline v1)",
+  "rows": [
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 1,
+      "revenue_usd": 100000.0,
+      "cogs_usd": 26000.0,
+      "cac_usd": 592000.0
+    },
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 2,
+      "revenue_usd": 100363.64,
+      "cogs_usd": 26094.55,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 3,
+      "revenue_usd": 100727.27,
+      "cogs_usd": 26189.09,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 4,
+      "revenue_usd": 101090.91,
+      "cogs_usd": 26283.64,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 5,
+      "revenue_usd": 101454.55,
+      "cogs_usd": 26378.18,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 6,
+      "revenue_usd": 101818.18,
+      "cogs_usd": 26472.73,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 7,
+      "revenue_usd": 102181.82,
+      "cogs_usd": 26567.27,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 8,
+      "revenue_usd": 102545.45,
+      "cogs_usd": 26661.82,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 9,
+      "revenue_usd": 102909.09,
+      "cogs_usd": 26756.36,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 10,
+      "revenue_usd": 103272.73,
+      "cogs_usd": 26850.91,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 11,
+      "revenue_usd": 103636.36,
+      "cogs_usd": 26945.45,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "expected_lifetime_months": 36,
+      "tenure_month": 12,
+      "revenue_usd": 104000.0,
+      "cogs_usd": 27040.0,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 1,
+      "revenue_usd": 100000.0,
+      "cogs_usd": 26000.0,
+      "cac_usd": 600000.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 2,
+      "revenue_usd": 100363.64,
+      "cogs_usd": 26094.55,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 3,
+      "revenue_usd": 100727.27,
+      "cogs_usd": 26189.09,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 4,
+      "revenue_usd": 101090.91,
+      "cogs_usd": 26283.64,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 5,
+      "revenue_usd": 101454.55,
+      "cogs_usd": 26378.18,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 6,
+      "revenue_usd": 101818.18,
+      "cogs_usd": 26472.73,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 7,
+      "revenue_usd": 102181.82,
+      "cogs_usd": 26567.27,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 8,
+      "revenue_usd": 102545.45,
+      "cogs_usd": 26661.82,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 9,
+      "revenue_usd": 102909.09,
+      "cogs_usd": 26756.36,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 10,
+      "revenue_usd": 103272.73,
+      "cogs_usd": 26850.91,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 11,
+      "revenue_usd": 103636.36,
+      "cogs_usd": 26945.45,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "expected_lifetime_months": 36,
+      "tenure_month": 12,
+      "revenue_usd": 104000.0,
+      "cogs_usd": 27040.0,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 1,
+      "revenue_usd": 100000.0,
+      "cogs_usd": 28000.0,
+      "cac_usd": 504000.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 2,
+      "revenue_usd": 100181.82,
+      "cogs_usd": 28050.91,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 3,
+      "revenue_usd": 100363.64,
+      "cogs_usd": 28101.82,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 4,
+      "revenue_usd": 100545.45,
+      "cogs_usd": 28152.73,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 5,
+      "revenue_usd": 100727.27,
+      "cogs_usd": 28203.64,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 6,
+      "revenue_usd": 100909.09,
+      "cogs_usd": 28254.55,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 7,
+      "revenue_usd": 101090.91,
+      "cogs_usd": 28305.45,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 8,
+      "revenue_usd": 101272.73,
+      "cogs_usd": 28356.36,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 9,
+      "revenue_usd": 101454.55,
+      "cogs_usd": 28407.27,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 10,
+      "revenue_usd": 101636.36,
+      "cogs_usd": 28458.18,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 11,
+      "revenue_usd": 101818.18,
+      "cogs_usd": 28509.09,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "expected_lifetime_months": 24,
+      "tenure_month": 12,
+      "revenue_usd": 102000.0,
+      "cogs_usd": 28560.0,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 1,
+      "revenue_usd": 100000.0,
+      "cogs_usd": 24000.0,
+      "cac_usd": 836000.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 2,
+      "revenue_usd": 100909.09,
+      "cogs_usd": 24218.18,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 3,
+      "revenue_usd": 101818.18,
+      "cogs_usd": 24436.36,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 4,
+      "revenue_usd": 102727.27,
+      "cogs_usd": 24654.54,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 5,
+      "revenue_usd": 103636.36,
+      "cogs_usd": 24872.73,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 6,
+      "revenue_usd": 104545.45,
+      "cogs_usd": 25090.91,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 7,
+      "revenue_usd": 105454.55,
+      "cogs_usd": 25309.09,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 8,
+      "revenue_usd": 106363.64,
+      "cogs_usd": 25527.27,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 9,
+      "revenue_usd": 107272.73,
+      "cogs_usd": 25745.46,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 10,
+      "revenue_usd": 108181.82,
+      "cogs_usd": 25963.64,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 11,
+      "revenue_usd": 109090.91,
+      "cogs_usd": 26181.82,
+      "cac_usd": 0.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "expected_lifetime_months": 60,
+      "tenure_month": 12,
+      "revenue_usd": 110000.0,
+      "cogs_usd": 26400.0,
+      "cac_usd": 0.0
+    }
+  ]
+}
