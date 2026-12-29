@@ -1,0 +1,38 @@
+{
+  "experiment": "exp02_contribution_collapse_bridge",
+  "total_contribution_drift_usd": -1039840.0,
+  "bridge": [
+    {
+      "cohort_id": "2025-Q1",
+      "v1_net_contribution_usd": 313760.0,
+      "v2_net_contribution_usd": 116000.0,
+      "contribution_delta_usd": -197760.0,
+      "cac_delta_usd": -12000.0,
+      "gp_delta_usd": -209760.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "v1_net_contribution_usd": 305760.0,
+      "v2_net_contribution_usd": 131040.0,
+      "contribution_delta_usd": -174720.0,
+      "cac_delta_usd": 55200.0,
+      "gp_delta_usd": -119520.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "v1_net_contribution_usd": 368640.0,
+      "v2_net_contribution_usd": 140000.0,
+      "contribution_delta_usd": -228640.0,
+      "cac_delta_usd": 196000.0,
+      "gp_delta_usd": -32640.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "v1_net_contribution_usd": 121600.0,
+      "v2_net_contribution_usd": -317120.0,
+      "contribution_delta_usd": -438720.0,
+      "cac_delta_usd": 429600.0,
+      "gp_delta_usd": -9120.0
+    }
+  ]
+}

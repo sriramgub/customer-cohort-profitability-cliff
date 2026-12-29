@@ -1,0 +1,45 @@
+{
+  "experiment": "exp01_blended_vs_cohort_cliffs",
+  "blended_gm_pct": 69.0,
+  "blended_nrr_pct": 97.5,
+  "blended_payback_months": 11.74,
+  "blended_ltv_cac_ratio": 3.4,
+  "cohorts": [
+    {
+      "cohort_id": "2025-Q1",
+      "segment": "LEGACY_DIRECT",
+      "gross_margin_pct": 58.0,
+      "nrr_pct": 100.0,
+      "payback_months": 10.0,
+      "ltv_cac_ratio": 3.6,
+      "net_contribution_usd": 116000.0
+    },
+    {
+      "cohort_id": "2025-Q2",
+      "segment": "MID_MARKET",
+      "gross_margin_pct": 72.0,
+      "nrr_pct": 82.0,
+      "payback_months": 10.0,
+      "ltv_cac_ratio": 3.6,
+      "net_contribution_usd": 131040.0
+    },
+    {
+      "cohort_id": "2025-Q3",
+      "segment": "SMB_PAID",
+      "gross_margin_pct": 70.0,
+      "nrr_pct": 100.0,
+      "payback_months": 10.0,
+      "ltv_cac_ratio": 2.4,
+      "net_contribution_usd": 140000.0
+    },
+    {
+      "cohort_id": "2025-Q4",
+      "segment": "ENTERPRISE",
+      "gross_margin_pct": 76.0,
+      "nrr_pct": 108.0,
+      "payback_months": 16.01,
+      "ltv_cac_ratio": 3.75,
+      "net_contribution_usd": -317120.0
+    }
+  ]
+}
