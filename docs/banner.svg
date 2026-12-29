@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="lavBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#262033"/>
+      <stop offset="55%" stop-color="#44375C"/>
+      <stop offset="100%" stop-color="#6F5E8E"/>
+    </linearGradient>
+    <radialGradient id="lavGlow" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#DFD4F2" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#DFD4F2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#lavBg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#lavGlow)"/>
+  <rect x="28" y="28" width="1144" height="224" rx="14" fill="none" stroke="#DFD4F2" stroke-opacity="0.28" stroke-width="1.2"/>
+  <text x="58" y="76" fill="#DFD4F2" font-family="Georgia, serif" font-size="14" letter-spacing="3">COMMERCIAL FP&amp;A UNIT ECONOMICS  |  FY2026</text>
+  <text x="58" y="132" fill="#FAF8FD" font-family="Georgia, serif" font-size="44" font-weight="700">customer-cohort-profitability-cliff</text>
+  <text x="58" y="170" fill="#E6DFF2" font-family="Helvetica, Arial, sans-serif" font-size="18">Quarterly Cohort Gross Margin, NRR Cliff, CAC Payback, LTV:CAC Hurdle, and SQLite Parity</text>
+  <g transform="translate(58, 198)">
+    <rect width="260" height="36" rx="8" fill="#FAF8FD" fill-opacity="0.14"/>
+    <text x="16" y="23" fill="#FAF8FD" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Contrib Drift: -$1,039,840.00</text>
+  </g>
+  <g transform="translate(335, 198)">
+    <rect width="235" height="36" rx="8" fill="#FAF8FD" fill-opacity="0.14"/>
+    <text x="16" y="23" fill="#FAF8FD" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600">CAC Drift: +$668,800.00</text>
+  </g>
+  <g transform="translate(587, 198)">
+    <rect width="215" height="36" rx="8" fill="#FAF8FD" fill-opacity="0.14"/>
+    <text x="16" y="23" fill="#FAF8FD" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600">SQLite Parity: $0.00</text>
+  </g>
+  <g transform="translate(819, 198)">
+    <rect width="215" height="36" rx="8" fill="#FAF8FD" fill-opacity="0.14"/>
+    <text x="16" y="23" fill="#FAF8FD" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600">79 Tests | 98.96% Cov</text>
+  </g>
+</svg>

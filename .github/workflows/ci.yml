@@ -1,0 +1,80 @@
+name: CI
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+    branches: ["main", "master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Verify repository hygiene
+        run: python3 tools/check_repo_hygiene.py
+
+      - name: Run lint checks
+        run: python3 tools/check_lint.py
+
+      - name: Run deterministic test suite with coverage
+        run: PYTHONPATH=src python3 tools/run_tests.py
+
+      - name: Verify anchored metrics in README.md
+        run: python3 tools/check_numbers.py
+
+      - name: Verify CLI exit codes
+        run: |
+          set +e
+          PYTHONPATH=src python3 -m cohort_cliff audit >/dev/null
+          CODE=$?
+          set -e
+          if [ "$CODE" -ne 2 ]; then
+            echo "Expected exit code 2 on cohort cliff breaches, got $CODE"
+            exit 1
+          fi
+          PYTHONPATH=src python3 -m cohort_cliff audit --allow-faults >/dev/null
+          PYTHONPATH=src python3 -m cohort_cliff cohorts >/dev/null
+          PYTHONPATH=src python3 -m cohort_cliff reconcile >/dev/null
+
+      - name: Publish coverage summary
+        if: always()
+        run: |
+          if [ -n "${GITHUB_STEP_SUMMARY:-}" ] && [ -f coverage.json ]; then
+            echo "## Customer Cohort Profitability Cliff CI (Python ${{ matrix.python-version }})" >> "$GITHUB_STEP_SUMMARY"
+            python3 - << 'PYEOF' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          with open("coverage.json", encoding="utf-8") as fh:
+              totals = json.load(fh)["totals"]
+          print(f"- Tests: {totals['tests_total']} passed (failures: {totals['failures']}, errors: {totals['errors']})")
+          print(f"- Line coverage: {totals['percent_covered']:.2f}% ({totals['covered_lines']}/{totals['executable_lines']} lines)")
+          PYEOF
+          fi
+
+      - name: Upload test and coverage artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports-py${{ matrix.python-version }}
+          if-no-files-found: ignore
+          path: |
+            junit.xml
+            coverage.json

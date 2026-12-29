@@ -1,0 +1,20 @@
+{
+  "frames": 9,
+  "steps": [
+    {
+      "title": "Step 1/3: Cohort Profitability Cliff Audit Gate",
+      "command": "python3 -m cohort_cliff audit",
+      "exit_code": 2
+    },
+    {
+      "title": "Step 2/3: Quarterly Cohort Unit Economics Scorecard",
+      "command": "python3 -m cohort_cliff cohorts",
+      "exit_code": 0
+    },
+    {
+      "title": "Step 3/3: SQLite Cohort Contribution Parity Check",
+      "command": "python3 -m cohort_cliff reconcile",
+      "exit_code": 0
+    }
+  ]
+}

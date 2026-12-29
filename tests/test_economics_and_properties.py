@@ -24,7 +24,13 @@ class TestEconomicsAndProperties(unittest.TestCase):
     def test_expanding_cohort_has_nrr_above_100(self) -> None:
         rows = [
             CohortMonth(
-                "C2", "ENT", 48, m, 100000.0 + (m - 1) * 1000.0, 20000.0, 800000.0 if m == 1 else 0.0
+                "C2",
+                "ENT",
+                48,
+                m,
+                100000.0 + (m - 1) * 1000.0,
+                20000.0,
+                800000.0 if m == 1 else 0.0,
             )
             for m in range(1, 13)
         ]
